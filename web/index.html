@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slurm Priority Explorer · Princeton Research Computing</title>
+<meta name="description" content="Understand why your Slurm job is waiting: priority, fair share, place in line and estimated start time.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e57a24'/%3E%3Cpath d='M6 20h20l-2-6h-6l-2-3h-6l-2 3H8z' fill='white'/%3E%3Ccircle cx='11' cy='22' r='2.4' fill='%2326231f'/%3E%3Ccircle cx='21' cy='22' r='2.4' fill='%2326231f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><b>Slurm Priority Explorer</b><span id="brand-sub">Princeton Research Computing</span></div>
+    <nav class="nav" id="nav">
+      <a href="#overview">Overview</a><a href="#lookup">Job lookup</a><a href="#queue">My queue</a><a href="#priority">Priority</a><a href="#fairshare">Fair share</a>
+      <a href="#traffic">Traffic</a><a href="#whatif">What if</a><a href="#partitions">Partitions</a><a href="#guide">Guide</a>
+    </nav>
+    <div class="who" id="who"></div>
+  </div>
+</header>
+<main>
+  <section id="overview" style="padding-top:0"></section>
+  <section id="lookup"></section>
+  <section id="queue"></section>
+  <section id="priority"></section>
+  <section id="fairshare"></section>
+  <section id="traffic"></section>
+  <section id="whatif"></section>
+  <section id="partitions"></section>
+  <section id="guide"></section>
+</main>
+<footer>
+  <div class="in">
+    <div>
+      <div>Author: Youssef Ali <a href="mailto:ryali@princeton.edu">ryali@princeton.edu</a> (any questions send me on email)</div>
+      <div class="fine">Princeton Research Computing. Everything here is read from Slurm (<code>squeue</code>, <code>sprio</code>, <code>sshare</code>, <code>scontrol</code>, <code>sacct</code>). Start times are model estimates, not promises.</div>
+    </div>
+    <div class="fine" id="foot-meta"></div>
+  </div>
+</footer>
+<script src="/js/err.js"></script>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
